@@ -22,7 +22,7 @@
     ➡️ <a href="https://www.uvdesk.com/en/opensource/">Website</a> | <a href="https://docs.uvdesk.com/">Documentation</a> | <a href="https://www.uvdesk.com/en/blog/open-source-helpdesk-installation-on-ubuntu-uvdesk/">Installation Guide</a> | <a href="https://forums.uvdesk.com/">Forums</a> | <a href="https://www.facebook.com/uvdesk/">Community</a> ⬅️
 </p>
 
-<p align="center" style="display: inline;">
+<!-- <p align="center" style="display: inline;">
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/ar.svg" alt="Arabic" width="24" height="24">
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/de.svg" alt="German" width="24" height="24">
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt="English" width="24" height="24">
@@ -33,6 +33,19 @@
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/pl.svg" alt="Polish" width="24" height="24">
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/tr.svg" alt="Turkish" width="24" height="24">
     <img class="flag-img" src="https://flagicons.lipis.dev/flags/4x3/cn.svg" alt="Chinese" width="24" height="24">
+</p> -->
+<p align="center">
+  <img src="https://flagicons.lipis.dev/flags/4x3/ar.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/de.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/es.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/fr.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/it.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/dk.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/pl.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/tr.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/cn.svg" width="24"> &nbsp;&nbsp;
+  <img src="https://flagicons.lipis.dev/flags/4x3/br.svg" width="24">
 </p>
 
 <p align="center">
